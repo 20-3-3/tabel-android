@@ -4,7 +4,7 @@
 // использования работают без сети. Сохраняются только удачные ответы (ошибка сайта в кэш не попадает). Смены и настройки здесь не хранятся — только файлы приложения.
 // Имена всех кэшей «Табеля» начинаются с tabel- : на этом же сайте живёт iOS-версия, её кэши не трогаем.
 const PREFIX = 'tabel-';
-const CACHE = PREFIX + 'v28-2';
+const CACHE = PREFIX + 'v29';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
